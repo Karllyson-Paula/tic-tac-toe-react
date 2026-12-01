@@ -1,0 +1,48 @@
+.board-container {
+  display: grid;
+  justify-items: center;
+  gap: 18px;
+}
+
+.game-status {
+  min-height: 28px;
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #36566b;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  width: min(78vw, 390px);
+  padding: 12px;
+  border-radius: 22px;
+  background: #dce8ef;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.8);
+}
+
+.new-game-button {
+  border: 0;
+  border-radius: 999px;
+  padding: 13px 24px;
+  background: #1f4a64;
+  color: #ffffff;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 8px 18px rgba(31, 74, 100, 0.22);
+  transition: background 150ms ease, transform 150ms ease;
+}
+
+.new-game-button:hover {
+  background: #2b6688;
+  transform: translateY(-2px);
+}
+
+.new-game-button:focus-visible,
+.square:focus-visible {
+  outline: 3px solid #ffb703;
+  outline-offset: 3px;
+}

@@ -1,0 +1,10 @@
+.app {
+  width: min(92vw, 520px);
+  text-align: center;
+}
+
+.app h1 {
+  margin: 0 0 24px;
+  font-size: clamp(2rem, 8vw, 3.25rem);
+  color: #1f4a64;
+}

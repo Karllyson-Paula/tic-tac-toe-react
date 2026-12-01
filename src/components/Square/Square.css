@@ -1,0 +1,28 @@
+.square {
+  width: 100%;
+  aspect-ratio: 1;
+  border: 0;
+  border-radius: 14px;
+  background: #ffffff;
+  color: #263238;
+  box-shadow: 0 8px 22px rgba(45, 74, 92, 0.12);
+  font-size: clamp(2.5rem, 13vw, 4.5rem);
+  font-weight: 800;
+  line-height: 1;
+  cursor: pointer;
+  transition: transform 150ms ease, box-shadow 150ms ease, background 150ms ease;
+}
+
+.square-empty:hover {
+  transform: translateY(-3px);
+  background: #f8fbfd;
+  box-shadow: 0 12px 26px rgba(45, 74, 92, 0.16);
+}
+
+.square-x {
+  color: #1677b8;
+}
+
+.square-o {
+  color: #e25a5a;
+}
